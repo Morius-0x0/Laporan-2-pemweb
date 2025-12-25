@@ -1,0 +1,80 @@
+*{
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+img{
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 20px;
+    width: 340px;
+    height: 200px;
+}
+.header{
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    /* border-bottom: 2px solid #ddd; */
+}
+.container{
+    max-width: 1100px;
+    margin: auto;
+    background:repeating-linear-gradient(#770000,#3f0000,#210000);
+}
+body{
+    background:linear-gradient(to top, #770000,#3f0000,#210000);
+    margin: auto;
+    padding: 20px;
+}
+.header h1{
+    margin: 0;
+}
+.sidebar{
+    width: 30%;
+    padding: 20px;
+}
+.sidebar h3{
+    padding: 8px;
+    margin-top: 10px;
+    border-radius: 8px;
+    border: 2px solid #770000;
+}
+.sidebar ul{
+    padding-left: 20px;
+    margin: 10px;
+}
+.konten{
+    display: flex;
+    color: rgb(148, 148, 148);
+}
+.main{
+    width: 70%;
+    padding: 20px;
+}
+.main h2{
+    border-bottom: 2px;
+    padding-bottom: 5px;
+    text-align: center;
+    border-radius: 8px;
+    border: 2px solid #770000;
+}
+.gawe{
+    margin-bottom: 15px;
+}
+.gawe h4{
+    margin: 5px 0;
+}
+.gawe ul{
+    padding-left: 20px;
+}
+.ui{
+     background:linear-gradient(to top, #770000,#3f0000,#210000,#160000);
+    padding: 8px;
+}
+@media screen and (max-width: 768px){
+    .konten{
+        flex-direction: column;
+    }
+    .sidebar, .main{
+        width: 100%;
+    }
+}
